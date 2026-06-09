@@ -1,4 +1,4 @@
-# @metableton/flip-flap-counter
+# flip-flap-counter
 
 Un petit package JavaScript/React pour créer un compteur visuel style **flip-flap / split-flap display** : chiffres mécaniques, affichage de statistiques, compteurs annuels, dashboards, infographies web, etc.
 
