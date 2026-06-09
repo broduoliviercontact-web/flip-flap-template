@@ -1,0 +1,32 @@
+{
+  "name": "@metableton/flip-flap-counter",
+  "version": "0.1.0",
+  "description": "Reusable flip-flap / split-flap style counter for React, JavaScript, and Max/MSP Node for Max.",
+  "type": "module",
+  "license": "MIT",
+  "author": "METABLETON",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./src/core/index.js",
+  "module": "./src/react/index.js",
+  "exports": {
+    ".": "./src/react/index.js",
+    "./core": "./src/core/index.js",
+    "./react": "./src/react/index.js",
+    "./react/style.css": "./src/react/FlipFlapCounter.css",
+    "./max": "./src/max/counter.node.cjs"
+  },
+  "scripts": {
+    "dev": "npm --prefix examples/react-vite run dev",
+    "demo:install": "npm --prefix examples/react-vite install",
+    "test:core": "node ./test-core.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {}
+}
